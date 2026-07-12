@@ -44,7 +44,7 @@
                     type="search"
                     placeholder="Search destinations"
                     name="search"
-                    value="<%= search %>"
+                    value="<%= typeof search !== 'undefined' ? search : '' %>"
                 />
                 <button class="btn btn-search" type="submit">
                     <i class="fa-solid fa-magnifying-glass"></i>Search
