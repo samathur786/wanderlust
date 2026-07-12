@@ -63,10 +63,9 @@ const sessionOptions = {
   },
 };
 
-//Create Api
-// app.get('/', (req, res)=>{
-//     res.send("hi! root is working");
-// });
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
 
 
 app.use(session(sessionOptions));
