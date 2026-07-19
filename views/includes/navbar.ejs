@@ -59,7 +59,56 @@
         <% } %>
 
         <% if (currUser) { %>
-            <a class="nav-link" href="/logout"><b>Log out</b></a>
+
+        <div class="dropdown">
+
+            <div
+                class="user-avatar"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+            >
+                <%= currUser.username.charAt(0).toUpperCase() %>
+            </div>
+
+            <ul class="dropdown-menu dropdown-menu-end">
+
+                <li class="dropdown-header">
+
+                    <strong><%= currUser.username %></strong><br>
+
+                    <small class="text-muted">
+                        <%= currUser.email %>
+                    </small>
+
+                </li>
+
+                <li><hr class="dropdown-divider"></li>
+
+                <li>
+                    <a class="dropdown-item" href="/profile">
+                        <i class="fa-regular fa-user me-2"></i>
+                        My Profile
+                    </a>
+                </li>
+
+                <li>
+                    <a class="dropdown-item" href="/listings/my">
+                        <i class="fa-solid fa-house me-2"></i>
+                        My Listings
+                    </a>
+                </li>
+
+                <li>
+                    <a class="dropdown-item text-danger" href="/logout">
+                        <i class="fa-solid fa-right-from-bracket me-2"></i>
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
         <% } %>
     </div>
     </div>

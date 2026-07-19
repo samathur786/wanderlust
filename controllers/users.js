@@ -36,6 +36,10 @@ module.exports.login =  async (req, res) => {
         res.redirect(redirectUrl);
 };
 
+module.exports.renderProfile = (req, res) => {
+    res.render("users/profile.ejs");
+};
+
 module.exports.logout =  (req, res, next) => {
     req.logout((err) => {
         if (err) {

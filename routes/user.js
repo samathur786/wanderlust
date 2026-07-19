@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const wrapAsync = require("../utils/wrapAsync.js");
 const passport = require("passport");
-const {saveRedirectUrl} = require("../middleware.js");
+const { saveRedirectUrl, isLoggedIn } = require("../middleware.js");
 const userController = require("../controllers/users.js");
 
 router
@@ -20,6 +20,8 @@ router.route("/login")
     }),
    userController.login
 );
+
+router.get("/profile", isLoggedIn, userController.renderProfile);
 
 router.get("/logout",userController.logout);
 

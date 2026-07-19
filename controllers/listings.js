@@ -23,6 +23,14 @@ module.exports.index = async (req, res) => {
     });
 };
 
+module.exports.myListings = async (req, res) => {
+    const listings = await Listing.find({
+        owner: req.user._id,
+    });
+
+    res.render("listings/myListings.ejs", { listings });
+};
+
 module.exports.renderNewForm = (req,res)=>{
     res.render("listings/new.ejs");
 };

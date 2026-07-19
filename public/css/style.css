@@ -120,3 +120,36 @@ body {
     width: 100%;
     border-radius: 12px;
 }
+
+.user-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #fe424d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.dropdown-menu{
+    min-width:250px;
+    border-radius:15px;
+}
+
+.dropdown-header{
+    white-space:normal;
+}
+
+.my-listing-card{
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.my-listing-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.15)!important;
+}
